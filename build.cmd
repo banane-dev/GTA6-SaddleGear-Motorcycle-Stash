@@ -16,7 +16,8 @@ python -B tools\catalogs.py || exit /b 1
 rc.exe /nologo /fo build\version.res src\version.rc || exit /b 1
 cl /nologo /O2 /MT /W3 /guard:cf /Fobuild\ /c vendor\minhook\src\buffer.c vendor\minhook\src\hook.c vendor\minhook\src\trampoline.c vendor\minhook\src\hde\hde64.c || exit /b 1
 set "MH=build\buffer.obj build\hook.obj build\trampoline.obj build\hde64.obj"
-cl %CXX% /LD src\plugin.cpp build\version.res %MH% /link /OUT:build\SaddleGear.asi /INCREMENTAL:NO /DYNAMICBASE /NXCOMPAT /GUARD:CF /OPT:REF /OPT:ICF /Brepro || exit /b 1
+lib /nologo /machine:x64 /def:src\vicehook.def /out:build\host_api.lib || exit /b 1
+cl %CXX% /LD src\plugin.cpp build\host_api.lib build\version.res %MH% /link /OUT:build\SaddleGear.asi /INCREMENTAL:NO /DYNAMICBASE /NXCOMPAT /GUARD:CF /OPT:REF /OPT:ICF /Brepro || exit /b 1
 if /I "%~1"=="compile" exit /b 0
 cl %CXX% tests\test.cpp %MH% /Fe:build\tests.exe /link /INCREMENTAL:NO || exit /b 1
 rem Both AutoStash modules are test doubles. They never enter dist.

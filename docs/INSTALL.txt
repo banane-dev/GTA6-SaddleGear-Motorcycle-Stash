@@ -1,19 +1,39 @@
-SaddleGear 1.0  |  Motorcycle Stash & Outfits  |  banane-dev
-GTA VI Story Mode 1.0.2.1 (1794606036)  |  Windows x64  |  VODKA + ViceHook 0.3.4
+SaddleGear 1.0.1  |  Motorcycle Stash & Outfits  |  banane-dev
+GTA VI Story Mode 1.0.2.1 (1794606036)  |  Windows x64
 English  /  Deutsch  /  Français
 
 ENGLISH
 
-1. Make a separate manual save. Empty any bags managed by another motorcycle
-   storage mod. Close the game and disable that mod, including BikeStash.
-   SaddleGear cannot import bags from another plugin.
-2. Extract the ZIP. Copy SaddleGear.asi, SaddleGear.ini and the included
-   Localization folder to the VODKA mods folder beside ViceHook.dll.
-   Merge the folders so other translations remain intact. Check for
-   mods\Localization\SaddleGear\en.ini. Keep all licence notices.
-3. Enable native mods and ViceHook in VODKA. Start the game fully and load
-   Story Mode in offline free roam. Look for "[SaddleGear] 1.0 active."
-   in mods\ViceHook.log. AutoStash is optional. No VISE menu is required.
+GTA VI Story Mode 1.0.2.1 on Windows x64 (build 1794606036). Single-player only.
+Use one ViceHook provider.
+
+Make a separate manual save. Empty any bags held by other motorcycle storage
+mods, then close the game and disable those mods, including BikeStash. Extract
+the ZIP.
+
+Copy SaddleGear.asi, SaddleGear.ini and Localization\SaddleGear together into
+one folder.
+
+VISE with its ViceHook bridge — use plugins beside the runner EXE. This includes
+VODKA Continued with VISE. LarpMoreBetter usually uses bin\plugins.
+
+Standalone ViceHook on VODKA, larp or another compatible runner — enable native
+mods and use the active mods folder containing ViceHook.dll.
+
+Keep your existing INI when updating. Merge the Localization folders.
+
+Load error 1114 or 126? Check that the selected loader provides ViceHook and
+that there is only one copy of this ASI. Check Vise.log for VISE or ViceHook.log
+for standalone ViceHook after restarting.
+
+Restart the game and load Story Mode. Stand behind your parked motorcycle in
+free roam. Look for the bag prompt. AutoStash is optional.
+
+Back up SaddleGear.bags with your saves. Older installations may keep it beside
+ViceHook.dll. Empty bikes before reducing slots or uninstalling. Empty
+unregistered bikes before leaving or reloading. If two copies exist, the mod
+leaves both untouched. Back up both and keep only the one that matches your save
+in the active folders.
 
 Park outside, get off and stand just behind the bike. Follow the prompts.
 On Xbox, use X at the prompt to stow a bag or open the list. Select a bag
@@ -21,19 +41,19 @@ and press A to take it or B to go back.
 On a registered bike, hold LB, press RB for Items and select the hanger
 at the lower right. Use LT or RT to cycle through outfits saved for vehicles.
 Allow a few seconds for the bike to combine partial bags. If a warning
-appears, check all slots and ViceHook.log before saving. Avoid reloading
+appears, check all slots and Vise.log or ViceHook.log before saving. Avoid reloading
 plugins during a transfer.
 
 On the pause map, select your registered bike for Max stash value. It adds
 the best listed cash offers across all bags. A buyer may pay less.
 
-Keep mods\SaddleGear.bags with your saves. Only registered bikes have
+Keep SaddleGear.bags with your saves. Only registered bikes have
 a recovery file. Unload unregistered bikes before leaving or reloading.
 
 SETTINGS
-Edit the existing lines under [SaddleGear] in mods\SaddleGear.ini while
+Edit the existing lines under [SaddleGear] in SaddleGear.ini while
 the game is closed. Restart fully. The ASI creates a missing INI on a
-supported start. Check the slot count in ViceHook.log. Switches use 1
+supported start. Check the slot count in Vise.log or ViceHook.log. Switches use 1
 for on and 0 for off. Invalid numbers revert to their defaults.
 
 StashSize=2          Slots per bike. Choose 2, 4, 6, 8 or 10.
@@ -60,21 +80,39 @@ To uninstall, empty the bikes first, wait for transfers, make a manual
 save and close the game. Remove SaddleGear.asi, SaddleGear.ini and only
 Localization\SaddleGear. Keep a backup of SaddleGear.bags until verified.
 
-
 DEUTSCH
 
-1. Lege einen separaten manuellen Spielstand an. Leere die Taschen einer
-   bisherigen Motorrad-Mod. Beende das Spiel und deaktiviere die bisherige
-   Mod, auch BikeStash. SaddleGear übernimmt keine fremden Taschendaten.
-2. Entpacke das ZIP. Kopiere SaddleGear.asi, SaddleGear.ini und den Ordner
-   Localization in den VODKA-Ordner mods neben ViceHook.dll. Führe die
-   Ordner zusammen und behalte andere Übersetzungen. Prüfe, ob
-   mods\Localization\SaddleGear\de.ini vorhanden ist. Bewahre die
-   Lizenzhinweise auf.
-3. Aktiviere native Mods und ViceHook in VODKA. Starte das Spiel vollständig
-   und lade den Story-Modus offline im freien Spiel. Suche in
-   mods\ViceHook.log nach "[SaddleGear] 1.0 active.". AutoStash ist optional.
-   Du brauchst kein VISE-Menü.
+GTA VI Story-Modus 1.0.2.1 für Windows x64 (Build 1794606036). Nur
+Einzelspieler. Verwende genau eine ViceHook-Variante.
+
+Lege einen separaten Spielstand an. Leere die Taschen anderer Motorradmods.
+Schließe das Spiel, deaktiviere diese Mods einschließlich BikeStash und entpacke
+die ZIP-Datei.
+
+Kopiere SaddleGear.asi, SaddleGear.ini und Localization\SaddleGear zusammen in
+einen Ordner.
+
+VISE mit ViceHook-Brücke — nutze plugins neben der EXE des Runners. Das gilt
+auch für VODKA Continued mit VISE. Bei LarpMoreBetter ist es meist bin\plugins.
+
+Eigenständiges ViceHook bei VODKA, larp oder einem kompatiblen Runner —
+aktiviere native Mods und nutze den aktiven mods-Ordner mit ViceHook.dll.
+
+Behalte beim Update deine INI. Führe die Localization-Ordner zusammen.
+
+Ladefehler 1114 oder 126? Prüfe, ob der gewählte Loader ViceHook bereitstellt
+und die ASI nur einmal installiert ist. Prüfe nach dem Neustart Vise.log bei
+VISE oder ViceHook.log bei eigenständigem ViceHook.
+
+Starte das Spiel neu und lade den Story-Modus. Stell dich im freien Spiel hinter
+dein geparktes Motorrad und achte auf den Taschenhinweis. AutoStash ist
+optional.
+
+Sichere SaddleGear.bags mit deinen Spielständen. Bei älteren Installationen kann
+sie neben ViceHook.dll liegen. Leere Motorräder vor der Deinstallation oder
+einer Platzreduzierung, nicht registrierte auch vor dem Verlassen oder Neuladen.
+Bei zwei Lagerdateien lässt die Mod beide unverändert. Sichere beide und belasse
+nur die zum Spielstand passende Datei in den aktiven Ordnern.
 
 Stell das Motorrad draußen ab, steig ab und stell dich direkt ans Heck.
 Mit X verstaust du beim passenden Hinweis eine Tasche oder öffnest die
@@ -83,22 +121,22 @@ ist die Xbox-Standardbelegung. Halte an deinem registrierten Motorrad LB
 und wechsle mit RB zu den Gegenständen. Wähle unten rechts
 den Kleiderbügel und blättere mit LT oder RT durch deine Fahrzeug-Outfits.
 Gib der Mod ein paar Sekunden zum Umpacken. Prüfe bei einer Warnung alle
-Plätze und ViceHook.log vor dem Speichern. Lade während eines Transfers
+Plätze und Vise.log oder ViceHook.log vor dem Speichern. Lade während eines Transfers
 keine Plugins neu.
 
 Wähle dein registriertes Motorrad auf der Pausenkarte aus. Der maximale
 Beutewert summiert die besten Bargeldangebote für den Inhalt aller
 Taschen. Einzelne Käufer können weniger zahlen.
 
-Sichere mods\SaddleGear.bags zusammen mit den Spielständen. Nur registrierte
+Sichere SaddleGear.bags zusammen mit den Spielständen. Nur registrierte
 Motorräder haben eine Wiederherstellungsdatei. Leere andere Motorräder vor
 dem Weggehen oder Neuladen.
 
 EINSTELLUNGEN
 Beende das Spiel, bearbeite im Abschnitt [SaddleGear] von
-mods\SaddleGear.ini die vorhandenen Zeilen und starte vollständig neu.
+SaddleGear.ini die vorhandenen Zeilen und starte vollständig neu.
 Die ASI legt eine fehlende INI beim ersten unterstützten Start an.
-ViceHook.log zeigt die Platzanzahl. Schalter kennen 1 für ein und 0 für aus.
+Vise.log oder ViceHook.log zeigt die Platzanzahl. Schalter kennen 1 für ein und 0 für aus.
 Ungültige Zahlenwerte fallen auf den jeweiligen Standard zurück.
 
 StashSize=2          2, 4, 6, 8 oder 10 Taschenplätze pro Motorrad.
@@ -127,20 +165,40 @@ speichern und das Spiel beenden. Entferne SaddleGear.asi, SaddleGear.ini
 und nur den Unterordner Localization\SaddleGear. Behalte eine Sicherung
 von SaddleGear.bags, bis du den Inhalt geprüft hast.
 
-
 FRANÇAIS
 
-1. Crée une sauvegarde manuelle distincte. Vide les sacs gérés par tout
-   autre mod de rangement pour motos. Ferme le jeu, puis désactive ce mod,
-   y compris BikeStash. SaddleGear ne peut pas importer ses sacs.
-2. Décompresse le ZIP. Copie SaddleGear.asi, SaddleGear.ini et le dossier
-   Localization dans le dossier mods de VODKA, à côté de ViceHook.dll.
-   Fusionne les dossiers pour conserver les autres traductions. Vérifie la
-   présence de mods\Localization\SaddleGear\fr.ini. Conserve les licences.
-3. Active les mods natifs et ViceHook dans VODKA. Relance le jeu et charge
-   le mode Histoire hors ligne, en exploration libre. Cherche la mention
-   "[SaddleGear] 1.0 active." dans mods\ViceHook.log. AutoStash est
-   facultatif. Aucun menu VISE n’est nécessaire.
+GTA VI en mode Histoire 1.0.2.1 sous Windows x64 (build 1794606036). Mode solo
+uniquement. Utilisez une seule version de ViceHook.
+
+Faites une sauvegarde à part. Videz les sacs des autres mods de rangement moto.
+Fermez le jeu, désactivez ces mods, y compris BikeStash, et décompressez le ZIP.
+
+Copiez SaddleGear.asi, SaddleGear.ini et Localization\SaddleGear dans un seul
+dossier.
+
+VISE avec son interface ViceHook — utilisez plugins à côté de l’exécutable, y
+compris sur VODKA Continued avec VISE. Sur LarpMoreBetter, il s’agit
+généralement de bin\plugins.
+
+ViceHook autonome sur VODKA, larp ou un autre environnement compatible — activez
+les mods natifs et utilisez le dossier mods actif contenant ViceHook.dll.
+
+Conservez votre fichier INI lors des mises à jour. Fusionnez les dossiers
+Localization.
+
+Erreur 1114 ou 126 ? Vérifiez que le chargeur fournit ViceHook et qu’il existe
+une seule copie de ce fichier ASI. Après redémarrage, consultez Vise.log pour
+VISE ou ViceHook.log pour ViceHook autonome.
+
+Relancez le jeu en mode Histoire. En mode libre, placez-vous derrière votre moto
+à l’arrêt et repérez la commande des sacs. AutoStash est facultatif.
+
+Sauvegardez SaddleGear.bags avec vos parties. Les anciennes installations
+peuvent le conserver près de ViceHook.dll. Videz les motos avant de réduire la
+capacité ou de désinstaller le mod, et les motos non enregistrées avant de
+partir ou de recharger. Si deux fichiers existent, le mod les laisse intacts.
+Sauvegardez les deux et ne gardez que le fichier correspondant à votre partie
+dans les dossiers actifs.
 
 Gare la moto dehors, descends et place-toi juste derrière elle. Suis les
 indications à l’écran. Avec les commandes Xbox par défaut, appuie sur X
@@ -150,21 +208,21 @@ appuie sur RB pour accéder aux objets et sélectionne
 le cintre en bas à droite. Utilise LT ou RT pour parcourir les tenues
 enregistrées pour les véhicules. Attends quelques secondes après avoir
 rangé les sacs. En cas d’alerte, vérifie tous les emplacements et
-ViceHook.log avant de sauvegarder. Évite de recharger les plugins pendant
+Vise.log ou ViceHook.log avant de sauvegarder. Évite de recharger les plugins pendant
 un transfert.
 
 Sur la carte du menu pause, sélectionne ta moto enregistrée pour voir la
 valeur maximale du butin de tous les sacs. Le total correspond aux meilleures
 offres en argent. Un acheteur peut proposer moins.
 
-Garde mods\SaddleGear.bags avec tes sauvegardes. Seules tes motos
+Garde SaddleGear.bags avec tes sauvegardes. Seules tes motos
 enregistrées bénéficient de cette restauration. Vide les autres avant de
 t’éloigner ou de recharger une partie.
 
 RÉGLAGES
 Ferme le jeu, modifie les lignes de la section [SaddleGear] dans
-mods\SaddleGear.ini et relance complètement le jeu. L’ASI crée le fichier
-manquant au premier démarrage compatible. ViceHook.log indique le nombre
+SaddleGear.ini et relance complètement le jeu. L’ASI crée le fichier
+manquant au premier démarrage compatible. Vise.log ou ViceHook.log indique le nombre
 de places. Utilise 1 pour activer et 0 pour désactiver. Les nombres
 incorrects reprennent leur valeur par défaut.
 
@@ -194,7 +252,6 @@ Pour désinstaller le mod, récupère les sacs, attends la fin des transferts,
 sauvegarde manuellement et ferme le jeu. Retire SaddleGear.asi, SaddleGear.ini
 et uniquement le sous-dossier Localization\SaddleGear. Conserve une copie
 de SaddleGear.bags le temps de vérifier le contenu.
-
 
 Credits  /  Quellen  /  Crédits
 Adapted from BikeStash 0.14.0 by matstar862. Uses MinHook and the ViceHook

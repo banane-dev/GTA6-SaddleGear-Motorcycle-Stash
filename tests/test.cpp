@@ -4,9 +4,9 @@
 static uint64_t fakeTime=100000;
 #define GetTickCount64() fakeTime
 #define GetTickCount() static_cast<DWORD>(fakeTime)
-#define DllMain TestEntry
+// The loader suite exercises the real ASI entry point with a test provider.
+#define SADDLEGEAR_UNIT_TEST
 #include "../src/plugin.cpp"
-#undef DllMain
 #include <random>
 #include <limits>
 #include <stdexcept>

@@ -1,6 +1,6 @@
 # SaddleGear · Motorradtaschen und Outfits für GTA VI
 
-[**Version 1.0 herunterladen (ZIP)**](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0/SaddleGear-1.0-VODKA.zip) · [Nur ASI](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0/SaddleGear.asi) · [Versionshinweise](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/tag/v1.0)
+[**Version 1.0.1 herunterladen (ZIP)**](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0.1/SaddleGear-1.0.1-VODKA.zip) · [Nur ASI](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0.1/SaddleGear.asi) · [Versionshinweise](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/tag/v1.0.1)
 
 [Einstellungen](#einstellungen) · [English](../README.md) · [Français](Francais.md) · [Illustrierte Bedienung](../assets/SaddleGear-Guide.jpg)
 
@@ -10,11 +10,17 @@
 
 ## Installation
 
-Für **GTA VI 1.0.2.1** unter Windows x64, Build **1794606036**, mit **VODKA** und **ViceHook**. Referenzversion ist ViceHook 0.3.4. Verwende die Mod offline im freien Spiel des Story-Modus. VISE und AutoStash sind dafür nicht erforderlich.
+**GTA VI Story-Modus 1.0.2.1** für Windows x64 (Build 1794606036). Nur Einzelspieler. Verwende genau eine ViceHook-Variante.
 
-1. Lege einen separaten manuellen Spielstand an. Leere die Taschen einer bisherigen Motorrad-Mod, beende das Spiel und deaktiviere die bisherige Mod. Das gilt auch für BikeStash. Fremde Taschendaten lassen sich nicht übernehmen.
-2. Wähle unter **Releases → v1.0 → Assets** die Datei **SaddleGear-1.0-VODKA.zip** und entpacke sie. Kopiere `SaddleGear.asi`, `SaddleGear.ini` und den Ordner `Localization` nach `mods` neben `ViceHook.dll`. Führe die Ordner zusammen, damit andere Übersetzungen erhalten bleiben. Prüfe, ob `mods\Localization\SaddleGear\de.ini` vorhanden ist.
-3. Aktiviere native Mods und ViceHook in VODKA. Starte das Spiel vollständig neu. So richtet SaddleGear die Plätze ein, bevor die Fahrzeuge geladen werden. Lade einen Spielstand und suche in `mods\ViceHook.log` nach `[SaddleGear] 1.0 active.`.
+1. Lege einen separaten Spielstand an. Leere die Taschen anderer Motorradmods. Schließe das Spiel, deaktiviere diese Mods einschließlich BikeStash und entpacke die ZIP-Datei.
+2. Kopiere `SaddleGear.asi`, `SaddleGear.ini` und `Localization\SaddleGear` zusammen in **einen** Ordner.
+   - **VISE mit ViceHook-Brücke** — nutze `plugins` neben der EXE des Runners. Das gilt auch für VODKA Continued mit VISE. Bei LarpMoreBetter ist es meist `bin\plugins`.
+   - **Eigenständiges ViceHook** bei VODKA, larp oder einem kompatiblen Runner — aktiviere native Mods und nutze den aktiven `mods`-Ordner mit `ViceHook.dll`.
+3. Behalte beim Update deine INI. Führe die Localization-Ordner zusammen. Starte das Spiel neu und lade den Story-Modus. Stell dich im freien Spiel hinter dein geparktes Motorrad und achte auf den Taschenhinweis. AutoStash ist optional.
+
+**Ladefehler 1114 oder 126?** Prüfe, ob der gewählte Loader ViceHook bereitstellt und die ASI nur einmal installiert ist. Prüfe nach dem Neustart `Vise.log` bei VISE oder `ViceHook.log` bei eigenständigem ViceHook.
+
+Sichere `SaddleGear.bags` mit deinen Spielständen. Bei älteren Installationen kann sie neben `ViceHook.dll` liegen. Leere Motorräder vor der Deinstallation oder einer Platzreduzierung, nicht registrierte auch vor dem Verlassen oder Neuladen. Bei zwei Lagerdateien lässt die Mod beide unverändert. Sichere beide und belasse nur die zum Spielstand passende Datei in den aktiven Ordnern.
 
 Die **einzelne ASI** ist mit der Datei im ZIP identisch und enthält deutsche und englische Warntexte. Beim ersten unterstützten Start legt sie eine fehlende `SaddleGear.ini` an. Zum Aktualisieren kannst du bei beendetem Spiel nur die ASI ersetzen. Behalte deine INI, Übersetzungen und die Taschendatei.
 
@@ -40,7 +46,7 @@ Der Balken zeigt den Füllstand einer einzelnen Tasche. Die zweite Aufnahme zeig
 
 ## Einstellungen
 
-Beende das Spiel, bearbeite [`mods\SaddleGear.ini`](../src/SaddleGear.ini) im Abschnitt `[SaddleGear]` und starte das Spiel vollständig neu. Die Startmeldung in `ViceHook.log` zeigt die gewählte Platzanzahl. Für Schalter steht `1` für ein und `0` für aus. Fehlerhafte oder fehlende Zahlenwerte fallen einzeln auf den Standard zurück.
+Beende das Spiel, bearbeite [`SaddleGear.ini`](../src/SaddleGear.ini) im Abschnitt `[SaddleGear]` und starte das Spiel vollständig neu. Die Startmeldung in `Vise.log` oder `ViceHook.log` zeigt die gewählte Platzanzahl. Für Schalter steht `1` für ein und `0` für aus. Fehlerhafte oder fehlende Zahlenwerte fallen einzeln auf den Standard zurück.
 
 | Einstellung | Standard | Wirkung |
 | --- | --- | --- |
@@ -66,11 +72,11 @@ Für **sechs Plätze ohne automatisches Umpacken** änderst du die vorhandenen Z
 - **Sichtbares Gepäck** ist selbst bei zehn Plätzen auf zwei Taschen am Heck begrenzt. Sitzt jemand hinten, rücken die Taschen nach hinten. Das Laden der Modelle kann kurz dauern. Maßgeblich ist der Inhalt im Inventar.
 - **Registrierte Motorräder** zeigen bei Beladung ein Taschensymbol am vorhandenen Kartenmarker und im passenden Eintrag der Handy-App Scooter Bros. Nach dem Leeren kehrt das vorherige Symbol zurück. Uneindeutige Marker und Hinweise zu Reparatur oder Beschlagnahmung bleiben erhalten.
 - **Maximaler Beutewert** erscheint beim Auswählen des eigenen Motorrads auf der Pausenkarte. Die Summe verwendet für jeden Gegenstand in allen Taschen das höchste gelistete Bargeldangebot. Ein einzelner Käufer kann weniger zahlen. Bei null, unklarer Zuordnung, vollem Anzeigespeicher oder vorrangigen Spielhinweisen kann die Zeile fehlen.
-- **Sichere `mods\SaddleGear.bags` zusammen mit deinen Spielständen.** Die Mod gleicht Fahrzeug, Inventar und Spielzeit ab. Warte nach Änderungen ein paar Sekunden mit dem Speichern. Bei einem älteren Spielstand oder geändertem Inventar kann die Zuordnung scheitern.
+- **Sichere `SaddleGear.bags` zusammen mit deinen Spielständen.** Die Mod gleicht Fahrzeug, Inventar und Spielzeit ab. Warte nach Änderungen ein paar Sekunden mit dem Speichern. Bei einem älteren Spielstand oder geändertem Inventar kann die Zuordnung scheitern.
 - **Nicht registrierte Motorräder** behalten Taschen nur in der aktuellen Spielwelt. Bis zu vier beladene Maschinen können vorübergehend erhalten bleiben. Leere sie vor dem Weggehen, Einlagern oder Neuladen. Bei Zerstörung kann die Beute verloren gehen.
 
 > [!IMPORTANT]
-> Prüfe bei einer Warnung alle Plätze und `ViceHook.log`, bevor du speicherst. Bei einem unbestätigten Transfer stoppt das automatische Umpacken. Es gibt weder einen automatischen zweiten Versuch noch eine Rückabwicklung. Lade während eines Transfers keine Plugins neu.
+> Prüfe bei einer Warnung alle Plätze und `Vise.log` oder `ViceHook.log`, bevor du speicherst. Bei einem unbestätigten Transfer stoppt das automatische Umpacken. Es gibt weder einen automatischen zweiten Versuch noch eine Rückabwicklung. Lade während eines Transfers keine Plugins neu.
 
 Die Mod führt Inventaraktionen im Spiel aus und schreibt ihre eigene Taschendatei. Vom Spiel gespeicherte Änderungen können bestehen bleiben. Nimm die Taschen vor dem Verkauf des Inhalts heraus.
 

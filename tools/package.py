@@ -8,7 +8,7 @@ from catalogs import LANGUAGES, ROOT
 
 DIST = ROOT / "dist"
 BINARY = "SaddleGear.asi"
-ARCHIVE = "SaddleGear-1.0-VODKA.zip"
+ARCHIVE = "SaddleGear-1.0.1-VODKA.zip"
 
 
 def manifest():

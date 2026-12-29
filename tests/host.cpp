@@ -22,8 +22,8 @@ API void logLine(const char* line) {
     if(std::strstr(line,"AutoPack=0 PackDelayMs=3000 RemoveEmptyBags=1 ShowBags=0 ItemsWheel=0 ShowBagIcons=0 ShowStashValue=0 KeepParked=0"))
         customOptions=true;
     if(mode==5) {
-        if(customOptions && std::strstr(line,"[SaddleGear] 1.0 active. 10 slots, 19 fit profiles, 1.0.2.1.")) state=1;
-    } else if(std::strstr(line,"[SaddleGear] 1.0 active. 2 slots, 19 fit profiles, 1.0.2.1.")) state=1;
+        if(customOptions && std::strstr(line,"[SaddleGear] 1.0.1 active. 10 slots, 19 fit profiles, 1.0.2.1.")) state=1;
+    } else if(std::strstr(line,"[SaddleGear] 1.0.1 active. 2 slots, 19 fit profiles, 1.0.2.1.")) state=1;
     if(std::strstr(line,"Unsupported build")) state=2;
     if(std::strstr(line,"Missing native")) state=3;
     if(std::strstr(line,"Unexpected game")) state=4;

@@ -15,7 +15,7 @@ SRC = ROOT / "src"
 BUILD = ROOT / "build"
 DIST = ROOT / "dist"
 BINARY = "SaddleGear.asi"
-ARCHIVE = "SaddleGear-1.0-VODKA.zip"
+ARCHIVE = "SaddleGear-1.0.1-VODKA.zip"
 LOCALES = "ar bn de en es fr hi id it ja ko pl pt ru tr ur zh zh-tw".split()
 
 
@@ -32,14 +32,14 @@ def check_plugin():
     assert plugin.FILE_HEADER.Characteristics & 0x2000
     assert plugin.OPTIONAL_HEADER.DllCharacteristics & 0x4140 == 0x4140
     imports = {entry.dll.lower() for entry in plugin.DIRECTORY_ENTRY_IMPORT}
-    assert imports <= {b"kernel32.dll", b"user32.dll"}, imports
+    assert b"vicehook.dll" in imports and imports <= {b"kernel32.dll", b"user32.dll", b"vicehook.dll"}, imports
     info = plugin.VS_FIXEDFILEINFO[0]
     assert info.FileVersionMS == info.ProductVersionMS == 0x10000
-    assert info.FileVersionLS == info.ProductVersionLS == 0
+    assert info.FileVersionLS == info.ProductVersionLS == 0x10000
     version = plugin.FileInfo[0][0].StringTable[0].entries
     assert version[b"ProductName"] == b"SaddleGear"
     assert version[b"OriginalFilename"] == BINARY.encode()
-    assert version[b"FileVersion"] == version[b"ProductVersion"] == b"1.0"
+    assert version[b"FileVersion"] == version[b"ProductVersion"] == b"1.0.1"
     assert (SRC / "SaddleGear.ini").read_bytes() in content
     assert (ROOT / "NOTICES.txt").read_bytes() in content
     assert (ROOT / "BIKESTASH-LICENSES.txt").read_bytes() in content

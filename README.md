@@ -1,8 +1,8 @@
 # SaddleGear · GTA VI Motorcycle Stash & Outfits
 
-[**Download v1.0 (ZIP)**](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0/SaddleGear-1.0-VODKA.zip) · [ASI only](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0/SaddleGear.asi) · [Release notes](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/tag/v1.0)
+[**Download v1.0.1 (ZIP)**](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0.1/SaddleGear-1.0.1-VODKA.zip) · [ASI only](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0.1/SaddleGear.asi) · [Release notes](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/tag/v1.0.1)
 
-[Install v1.0](#install) · [Controls](#controls) · [Screenshots](#in-game-screenshots) · [Settings](#settings) · [Keeping your bags](#keeping-your-bags) · [Deutsch](docs/Deutsch.md) · [Français](docs/Francais.md)
+[Install v1.0.1](#install) · [Controls](#controls) · [Screenshots](#in-game-screenshots) · [Settings](#settings) · [Keeping your bags](#keeping-your-bags) · [Deutsch](docs/Deutsch.md) · [Français](docs/Francais.md)
 
 ![Motorcycle stash bag, $2,000 pickup prompt and a marker above the parked bike](assets/SaddleGear-Cover.jpg)
 
@@ -10,11 +10,17 @@
 
 ## Install
 
-For **GTA VI Story Mode 1.0.2.1** on Windows x64, build **1794606036**, with **VODKA** and **ViceHook**. The reference loader is ViceHook 0.3.4. Use offline in free roam. No VISE menu or AutoStash installation is required.
+**GTA VI Story Mode 1.0.2.1** on Windows x64 (build 1794606036). Single-player only. Use one ViceHook provider.
 
-1. Make a separate manual save. Empty any bags held by another motorcycle storage mod, close the game and disable that mod. This includes BikeStash. SaddleGear cannot import another plugin's bags.
-2. Choose **SaddleGear-1.0-VODKA.zip** under **Releases → v1.0 → Assets**. Extract it and copy `SaddleGear.asi`, `SaddleGear.ini` and the `Localization` folder into VODKA's `mods` folder beside `ViceHook.dll`. Merge the folders to keep other translations. Check for `mods\Localization\SaddleGear\en.ini`.
-3. Enable native mods and ViceHook in your VODKA profile. Start the game fully so the configured slots can be set up before vehicles appear. Load a Story Mode save and look for `[SaddleGear] 1.0 active.` in `mods\ViceHook.log`.
+1. Make a separate manual save. Empty any bags held by other motorcycle storage mods, then close the game and disable those mods, including BikeStash. Extract the ZIP.
+2. Copy `SaddleGear.asi`, `SaddleGear.ini` and `Localization\SaddleGear` together into **one** folder.
+   - **VISE with its ViceHook bridge** — use `plugins` beside the runner EXE. This includes VODKA Continued with VISE. LarpMoreBetter usually uses `bin\plugins`.
+   - **Standalone ViceHook** on VODKA, larp or another compatible runner — enable native mods and use the active `mods` folder containing `ViceHook.dll`.
+3. Keep your existing INI when updating. Merge the Localization folders. Restart the game and load Story Mode. Stand behind your parked motorcycle in free roam. Look for the bag prompt. AutoStash is optional.
+
+**Load error 1114 or 126?** Check that the selected loader provides ViceHook and that there is only one copy of this ASI. Check `Vise.log` for VISE or `ViceHook.log` for standalone ViceHook after restarting.
+
+Back up `SaddleGear.bags` with your saves. Older installations may keep it beside `ViceHook.dll`. Empty bikes before reducing slots or uninstalling. Empty unregistered bikes before leaving or reloading. If two copies exist, the mod leaves both untouched. Back up both and keep only the one that matches your save in the active folders.
 
 **ASI only** gives you the identical plugin with English and German warning text built in. It creates `SaddleGear.ini` on the first supported start if the file is missing. The ZIP includes the INI, all 18 language files, [installation guide](docs/INSTALL.txt) and licence notices. The source archives are for developers.
 
@@ -47,7 +53,7 @@ These player captures show the bag UI and world marker.
 
 ## Settings
 
-Close the game, edit [`mods\SaddleGear.ini`](src/SaddleGear.ini) under `[SaddleGear]` and restart the game fully. The startup line in `ViceHook.log` reports the selected slot count. Missing or invalid numeric settings use their own defaults. For switches, `1` is on and `0` is off.
+Close the game, edit [`SaddleGear.ini`](src/SaddleGear.ini) under `[SaddleGear]` and restart the game fully. The startup line in `Vise.log` or `ViceHook.log` reports the selected slot count. Missing or invalid numeric settings use their own defaults. For switches, `1` is on and `0` is off.
 
 | Setting | Default | What it changes |
 | --- | --- | --- |
@@ -85,11 +91,11 @@ Select your motorcycle on the **pause map** to see **Max stash value** in the ga
 
 | Bike | What to expect |
 | --- | --- |
-| Registered | Back up `mods\SaddleGear.bags` with your saves. SaddleGear matches the bike, story inventory and in-game time to a stored snapshot. Allow a few seconds after a change before saving. An older save or a different inventory can prevent a match. |
+| Registered | Back up `SaddleGear.bags` with your saves. SaddleGear matches the bike, story inventory and in-game time to a stored snapshot. Allow a few seconds after a change before saving. An older save or a different inventory can prevent a match. |
 | Unregistered | Storage lasts only in the current world. Up to four loaded bikes can be held temporarily. Unload before leaving, using a garage or reloading. A wreck can cost you the contents. |
 
 > [!IMPORTANT]
-> If a transfer or restore warning appears, inspect all slots and `ViceHook.log` **before saving**. An unconfirmed transfer stops automatic packing. There is no automatic retry or rollback. Avoid plugin reloads during transfers.
+> If a transfer or restore warning appears, inspect all slots and `Vise.log` or `ViceHook.log` **before saving**. An unconfirmed transfer stops automatic packing. There is no automatic retry or rollback. Avoid plugin reloads during transfers.
 
 SaddleGear uses the game's inventory transactions and writes its own bag file. Items the game saves can persist. Retrieve bags before selling their contents.
 

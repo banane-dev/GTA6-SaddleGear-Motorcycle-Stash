@@ -232,13 +232,22 @@ void loadJournal() {
     if (std::fclose(out)!=0 || !whole || !MoveFileExW(fresh.c_str(),g_noteFile.c_str(),MOVEFILE_REPLACE_EXISTING|MOVEFILE_WRITE_THROUGH))
         storageWarning();
 }
-void readNotes(HMODULE module) {
-    wchar_t path[2048]{};
-    const auto length=GetModuleFileNameW(module,path,static_cast<DWORD>(std::size(path)));
-    if(!length || length>=std::size(path)) return storageWarning();
-    g_noteFile=path;
-    g_noteFile.resize(g_noteFile.find_last_of(L"\\/")+1);
-    g_noteFile+=L"SaddleGear.bags";
+void readNotes() {
+    // Older builds stored notes next to ViceHook.dll, even under VISE.
+    // Keep an existing journal in place. Never silently merge two histories.
+    const auto dir = modhost::folder(iniFile);
+    if (dir.empty()) return storageWarning();
+    g_noteFile = dir + L"SaddleGear.bags";
+    const auto oldDir = modhost::folder(modhost::modulePath(vh::dll));
+    const auto previous = oldDir + L"SaddleGear.bags";
+    if (!oldDir.empty() && _wcsicmp(dir.c_str(),oldDir.c_str()) && modhost::regular(previous)) {
+        if (modhost::regular(g_noteFile)) {
+            say("Two SaddleGear.bags journals found. Keep only the correct one before using storage.");
+            return storageWarning();
+        }
+        g_noteFile = previous;
+        say("Using the existing SaddleGear.bags next to ViceHook.dll.");
+    }
     loadJournal();
 }
 

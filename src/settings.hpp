@@ -46,11 +46,10 @@ Settings settings;
 HMODULE pluginModule{};
 std::wstring iniFile;
 
-// The loader can copy this ASI elsewhere. ViceHook stays in the mods folder.
 // The early worker always exits before the script reads these values.
 void readSettingsOnce() {
     if(!iniFile.empty()) return;
-    iniFile=l10n::iniPath(L"SaddleGear");
+    iniFile=modhost::ini(L"SaddleGear");
     settings=Settings::read(iniFile.c_str());
 }
 

@@ -1,6 +1,6 @@
 # SaddleGear · Sacoches et tenues à moto dans GTA VI
 
-[**Télécharger la v1.0 (ZIP)**](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0/SaddleGear-1.0-VODKA.zip) · [ASI seule](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0/SaddleGear.asi) · [Notes de version](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/tag/v1.0)
+[**Télécharger la v1.0.1 (ZIP)**](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0.1/SaddleGear-1.0.1-VODKA.zip) · [ASI seule](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0.1/SaddleGear.asi) · [Notes de version](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/tag/v1.0.1)
 
 [Réglages](#réglages) · [English](../README.md) · [Deutsch](Deutsch.md) · [Guide illustré des commandes](../assets/SaddleGear-Guide.jpg)
 
@@ -10,11 +10,17 @@
 
 ## Installation
 
-Pour **GTA VI 1.0.2.1** sous Windows x64, build **1794606036**, avec **VODKA** et **ViceHook**. La version de référence de ViceHook est la 0.3.4. Utilise le mod hors ligne, en exploration libre dans le mode Histoire. VISE et AutoStash sont facultatifs.
+**GTA VI en mode Histoire 1.0.2.1** sous Windows x64 (build 1794606036). Mode solo uniquement. Utilisez une seule version de ViceHook.
 
-1. Crée une sauvegarde manuelle distincte. Vide les sacs gérés par tout autre mod de rangement pour motos, ferme le jeu et désactive ce mod. Cela vaut aussi pour BikeStash. SaddleGear ne peut pas importer les sacs d’un autre mod.
-2. Dans **Releases → v1.0 → Assets**, choisis **SaddleGear-1.0-VODKA.zip**. Décompresse l’archive et copie `SaddleGear.asi`, `SaddleGear.ini` et le dossier `Localization` dans le dossier `mods` de VODKA, à côté de `ViceHook.dll`. Fusionne les dossiers pour conserver les autres traductions. Vérifie la présence de `mods\Localization\SaddleGear\fr.ini`.
-3. Active les mods natifs et ViceHook dans le profil VODKA. Relance complètement le jeu pour préparer les emplacements choisis avant le chargement des véhicules. Charge ta partie et cherche `[SaddleGear] 1.0 active.` dans `mods\ViceHook.log`.
+1. Faites une sauvegarde à part. Videz les sacs des autres mods de rangement moto. Fermez le jeu, désactivez ces mods, y compris BikeStash, et décompressez le ZIP.
+2. Copiez `SaddleGear.asi`, `SaddleGear.ini` et `Localization\SaddleGear` dans **un seul** dossier.
+   - **VISE avec son interface ViceHook** — utilisez `plugins` à côté de l’exécutable, y compris sur VODKA Continued avec VISE. Sur LarpMoreBetter, il s’agit généralement de `bin\plugins`.
+   - **ViceHook autonome** sur VODKA, larp ou un autre environnement compatible — activez les mods natifs et utilisez le dossier `mods` actif contenant `ViceHook.dll`.
+3. Conservez votre fichier INI lors des mises à jour. Fusionnez les dossiers Localization. Relancez le jeu en mode Histoire. En mode libre, placez-vous derrière votre moto à l’arrêt et repérez la commande des sacs. AutoStash est facultatif.
+
+**Erreur 1114 ou 126 ?** Vérifiez que le chargeur fournit ViceHook et qu’il existe une seule copie de ce fichier ASI. Après redémarrage, consultez `Vise.log` pour VISE ou `ViceHook.log` pour ViceHook autonome.
+
+Sauvegardez `SaddleGear.bags` avec vos parties. Les anciennes installations peuvent le conserver près de `ViceHook.dll`. Videz les motos avant de réduire la capacité ou de désinstaller le mod, et les motos non enregistrées avant de partir ou de recharger. Si deux fichiers existent, le mod les laisse intacts. Sauvegardez les deux et ne gardez que le fichier correspondant à votre partie dans les dossiers actifs.
 
 **L’ASI seule** est identique à celle du ZIP. Elle contient les alertes en anglais et en allemand. Elle crée le fichier `SaddleGear.ini` au premier démarrage compatible s’il manque. Pour le français, installe les fichiers de langue du ZIP. Lors d’une mise à jour, ferme le jeu et remplace seulement l’ASI pour conserver tes réglages et tes sacs.
 
@@ -40,7 +46,7 @@ La jauge indique le remplissage du sac sélectionné. La deuxième capture montr
 
 ## Réglages
 
-Ferme le jeu, modifie la section `[SaddleGear]` de [`mods\SaddleGear.ini`](../src/SaddleGear.ini) et relance complètement le jeu. Le journal `ViceHook.log` indique le nombre d’emplacements au démarrage. Utilise `1` pour activer une option et `0` pour la désactiver. Chaque valeur numérique absente ou incorrecte reprend sa valeur par défaut.
+Ferme le jeu, modifie la section `[SaddleGear]` de [`SaddleGear.ini`](../src/SaddleGear.ini) et relance complètement le jeu. Le journal `Vise.log` ou `ViceHook.log` indique le nombre d’emplacements au démarrage. Utilise `1` pour activer une option et `0` pour la désactiver. Chaque valeur numérique absente ou incorrecte reprend sa valeur par défaut.
 
 | Option | Défaut | Effet |
 | --- | --- | --- |
@@ -66,11 +72,11 @@ Pour **six places sans regroupement automatique**, modifie les lignes existantes
 - **Bagages visibles.** Deux sacs au maximum apparaissent de part et d’autre de la selle, même avec dix emplacements. Les sacs reculent pour laisser de la place au passager. Leur affichage peut prendre un instant. Vérifie le contenu dans l’inventaire.
 - **Motos enregistrées.** Une icône de sac remplace l’initiale du personnage sur le repère existant et dans la ligne correspondante de l’application Scooter Bros. L’icône précédente revient une fois la moto vide. Les repères ambigus et les alertes de réparation ou de mise en fourrière restent intacts.
 - **Valeur maximale du butin.** Sélectionne ta moto sur la carte du menu pause. Le montant additionne les meilleures offres en argent pour chaque objet de tous les sacs. Un acheteur peut proposer moins. La ligne reste masquée à zéro. Elle peut aussi manquer si la moto est mal identifiée, si le cache est plein ou si une alerte est prioritaire.
-- **Conserve `mods\SaddleGear.bags` avec tes sauvegardes.** Pour retrouver les sacs, le mod recoupe la moto enregistrée, l’inventaire et l’heure du jeu. Attends quelques secondes avant de sauvegarder. Une partie plus ancienne ou un inventaire différent peuvent empêcher la restauration.
+- **Conserve `SaddleGear.bags` avec tes sauvegardes.** Pour retrouver les sacs, le mod recoupe la moto enregistrée, l’inventaire et l’heure du jeu. Attends quelques secondes avant de sauvegarder. Une partie plus ancienne ou un inventaire différent peuvent empêcher la restauration.
 - **Motos non enregistrées.** Les sacs restent dans le monde en cours. Le mod peut y maintenir temporairement jusqu’à quatre motos chargées. Vide-les avant de t’éloigner, de les mettre au garage ou de recharger une partie. Une moto détruite peut perdre son contenu.
 
 > [!IMPORTANT]
-> En cas d’alerte, vérifie tous les emplacements et `ViceHook.log` **avant de sauvegarder**. Si un transfert reste sans confirmation, le regroupement s’arrête. Le mod ne relance ni n’annule automatiquement ce transfert. Évite de recharger les plugins pendant l’opération.
+> En cas d’alerte, vérifie tous les emplacements et `Vise.log` ou `ViceHook.log` **avant de sauvegarder**. Si un transfert reste sans confirmation, le regroupement s’arrête. Le mod ne relance ni n’annule automatiquement ce transfert. Évite de recharger les plugins pendant l’opération.
 
 SaddleGear utilise les transactions d’inventaire du jeu et écrit son propre fichier de sacs. Les changements sauvegardés par le jeu peuvent persister. Récupère les sacs avant de vendre leur contenu.
 

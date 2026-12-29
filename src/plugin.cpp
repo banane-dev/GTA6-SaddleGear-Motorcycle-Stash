@@ -11,7 +11,7 @@ namespace {
 saddle::msg::Pack messages;
 saddle::msg::Text tr;
 l10n::Selection language;
-constexpr char kVersion[]="1.0";
+constexpr char kVersion[]="1.0.1";
 #include "settings.hpp"
 constexpr uint32_t kGameBuild = 0x6AF783D4; // 1.0.2.1
 
@@ -934,9 +934,7 @@ bool initialize() {
     keptParkedBack();
     racks::afterReload();
     badges::init();
-    // ViceHook copies ASIs to a temporary directory on reload. Only the
-    // loader path points at the user's persistent mods folder.
-    readNotes(vh::dll);
+    readNotes();
     packing::initialize();
     setSizesEarly();
     if(settings.itemsWheel || settings.showBagIcons || settings.showStashValue) {
@@ -994,9 +992,10 @@ void scriptMain() {
 }
 } // namespace
 
+#ifndef SADDLEGEAR_UNIT_TEST
 BOOL APIENTRY DllMain(HMODULE module,DWORD reason,LPVOID terminating) {
     if(reason==DLL_PROCESS_ATTACH) {
-        if(!vh::load() || GetModuleHandleW(L"BikeStash.asi")) return FALSE;
+        if(!vh::load() || !modhost::sameProvider(vh::reg) || GetModuleHandleW(L"BikeStash.asi")) return FALSE;
         pluginModule=module;
         // Keep the worker's module mapped until its last instruction even
         // if the loader is reloaded before the first script tick.
@@ -1020,3 +1019,4 @@ BOOL APIENTRY DllMain(HMODULE module,DWORD reason,LPVOID terminating) {
     }
     return TRUE;
 }
+#endif

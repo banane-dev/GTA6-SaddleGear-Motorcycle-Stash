@@ -14,7 +14,8 @@ template<class T> T get(HMODULE m,const char* name) {
     return result;
 }
 int main(int argc,char** argv) {
-    const bool configured=argc==2 && !std::strcmp(argv[1],"--configured");
+    const bool split=argc==2 && !std::strcmp(argv[1],"--plugins");
+    const bool configured=split || (argc==2 && !std::strcmp(argv[1],"--configured"));
     HMODULE loader=LoadLibraryW(L"ViceHook.dll");
     if(!loader) return 1;
     auto setup=get<void(*)(void*,int)>(loader,"setup");
@@ -51,7 +52,7 @@ int main(int argc,char** argv) {
         const int test=configured ? 5:scenario;
         image[0x7ba630]=test==4 ? 0:ent[0];
         setup(image,test);
-        auto plugin=LoadLibraryW(L"SaddleGear.asi");
+        auto plugin=LoadLibraryW(split ? L".\\plugins\\SaddleGear.asi" : L".\\SaddleGear.asi");
         if(!plugin) { std::printf("Load failure: %lu\n",GetLastError()); return 3; }
         for(int i=0;i<5;++i) {
             const int status=tick();
