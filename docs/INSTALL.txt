@@ -1,0 +1,201 @@
+SaddleGear 1.0  |  Motorcycle Stash & Outfits  |  banane-dev
+GTA VI Story Mode 1.0.2.1 (1794606036)  |  Windows x64  |  VODKA + ViceHook 0.3.4
+English  /  Deutsch  /  Français
+
+ENGLISH
+
+1. Make a separate manual save. Empty any bags managed by another motorcycle
+   storage mod. Close the game and disable that mod, including BikeStash.
+   SaddleGear cannot import bags from another plugin.
+2. Extract the ZIP. Copy SaddleGear.asi, SaddleGear.ini and the included
+   Localization folder to the VODKA mods folder beside ViceHook.dll.
+   Merge the folders so other translations remain intact. Check for
+   mods\Localization\SaddleGear\en.ini. Keep all licence notices.
+3. Enable native mods and ViceHook in VODKA. Start the game fully and load
+   Story Mode in offline free roam. Look for "[SaddleGear] 1.0 active."
+   in mods\ViceHook.log. AutoStash is optional. No VISE menu is required.
+
+Park outside, get off and stand just behind the bike. Follow the prompts.
+On Xbox, use X at the prompt to stow a bag or open the list. Select a bag
+and press A to take it or B to go back.
+On a registered bike, hold LB, press RB for Items and select the hanger
+at the lower right. Use LT or RT to cycle through outfits saved for vehicles.
+Allow a few seconds for the bike to combine partial bags. If a warning
+appears, check all slots and ViceHook.log before saving. Avoid reloading
+plugins during a transfer.
+
+On the pause map, select your registered bike for Max stash value. It adds
+the best listed cash offers across all bags. A buyer may pay less.
+
+Keep mods\SaddleGear.bags with your saves. Only registered bikes have
+a recovery file. Unload unregistered bikes before leaving or reloading.
+
+SETTINGS
+Edit the existing lines under [SaddleGear] in mods\SaddleGear.ini while
+the game is closed. Restart fully. The ASI creates a missing INI on a
+supported start. Check the slot count in ViceHook.log. Switches use 1
+for on and 0 for off. Invalid numbers revert to their defaults.
+
+StashSize=2          Slots per bike. Choose 2, 4, 6, 8 or 10.
+AutoPack=1           Combine compatible loot on the same bike.
+PackDelayMs=1500     Wait 500 to 10000 ms before packing or cleanup.
+RemoveEmptyBags=1    Try to release confirmed empty bags independently.
+ShowBags=1           Show at most two rear bags, even with ten slots.
+ItemsWheel=1         Enable Items on registered bikes.
+ShowBagIcons=1       Show bag icons on markers and in Scooter Bros.
+ShowStashValue=1     Show maximum stash value on the pause map.
+KeepParked=1         Temporarily retain up to four loaded unregistered bikes.
+
+StashSize=6 gives six slots. Each bag keeps its original capacity. Before
+reducing the number of slots, back up your saves and SaddleGear.bags and
+unload registered bikes in each save. If a saved slot no longer fits, the
+mod keeps the snapshot and skips storage on that bike. Set StashSize=10,
+restart, load that save and unload the bags before reducing the size.
+
+Language=Auto follows the game for warnings. Edit SaddleGear.ini with the
+game closed to override it. The standalone ASI includes English and German
+fallbacks. The ZIP includes all 18 language files.
+
+To uninstall, empty the bikes first, wait for transfers, make a manual
+save and close the game. Remove SaddleGear.asi, SaddleGear.ini and only
+Localization\SaddleGear. Keep a backup of SaddleGear.bags until verified.
+
+
+DEUTSCH
+
+1. Lege einen separaten manuellen Spielstand an. Leere die Taschen einer
+   bisherigen Motorrad-Mod. Beende das Spiel und deaktiviere die bisherige
+   Mod, auch BikeStash. SaddleGear übernimmt keine fremden Taschendaten.
+2. Entpacke das ZIP. Kopiere SaddleGear.asi, SaddleGear.ini und den Ordner
+   Localization in den VODKA-Ordner mods neben ViceHook.dll. Führe die
+   Ordner zusammen und behalte andere Übersetzungen. Prüfe, ob
+   mods\Localization\SaddleGear\de.ini vorhanden ist. Bewahre die
+   Lizenzhinweise auf.
+3. Aktiviere native Mods und ViceHook in VODKA. Starte das Spiel vollständig
+   und lade den Story-Modus offline im freien Spiel. Suche in
+   mods\ViceHook.log nach "[SaddleGear] 1.0 active.". AutoStash ist optional.
+   Du brauchst kein VISE-Menü.
+
+Stell das Motorrad draußen ab, steig ab und stell dich direkt ans Heck.
+Mit X verstaust du beim passenden Hinweis eine Tasche oder öffnest die
+Liste. Mit A nimmst du die gewählte Tasche, mit B gehst du zurück. Das
+ist die Xbox-Standardbelegung. Halte an deinem registrierten Motorrad LB
+und wechsle mit RB zu den Gegenständen. Wähle unten rechts
+den Kleiderbügel und blättere mit LT oder RT durch deine Fahrzeug-Outfits.
+Gib der Mod ein paar Sekunden zum Umpacken. Prüfe bei einer Warnung alle
+Plätze und ViceHook.log vor dem Speichern. Lade während eines Transfers
+keine Plugins neu.
+
+Wähle dein registriertes Motorrad auf der Pausenkarte aus. Der maximale
+Beutewert summiert die besten Bargeldangebote für den Inhalt aller
+Taschen. Einzelne Käufer können weniger zahlen.
+
+Sichere mods\SaddleGear.bags zusammen mit den Spielständen. Nur registrierte
+Motorräder haben eine Wiederherstellungsdatei. Leere andere Motorräder vor
+dem Weggehen oder Neuladen.
+
+EINSTELLUNGEN
+Beende das Spiel, bearbeite im Abschnitt [SaddleGear] von
+mods\SaddleGear.ini die vorhandenen Zeilen und starte vollständig neu.
+Die ASI legt eine fehlende INI beim ersten unterstützten Start an.
+ViceHook.log zeigt die Platzanzahl. Schalter kennen 1 für ein und 0 für aus.
+Ungültige Zahlenwerte fallen auf den jeweiligen Standard zurück.
+
+StashSize=2          2, 4, 6, 8 oder 10 Taschenplätze pro Motorrad.
+AutoPack=1           Beute auf demselben Motorrad zusammenpacken.
+PackDelayMs=1500     500 bis 10000 ms vor dem Umpacken oder Aufräumen warten.
+RemoveEmptyBags=1    Geprüfte leere Taschen unabhängig davon entfernen.
+ShowBags=1           Maximal zwei Taschen am Heck zeigen, auch bei zehn Plätzen.
+ItemsWheel=1         Gegenstände am eigenen Motorrad freischalten.
+ShowBagIcons=1       Taschensymbol am Marker und in Scooter Bros anzeigen.
+ShowStashValue=1     Maximalen Beutewert auf der Pausenkarte anzeigen.
+KeepParked=1         Bis zu vier beladene fremde Motorräder zeitweise behalten.
+
+StashSize=6 gibt dir sechs Plätze. Die Kapazität einer einzelnen Tasche
+bleibt unverändert. Sichere vor einer Verkleinerung alle Spielstände
+und SaddleGear.bags. Leere die registrierten Motorräder in jedem Spielstand.
+Passt eine gespeicherte Tasche nicht mehr, behält die Mod die Daten und
+sperrt den betroffenen Stauraum. Setze StashSize=10, starte vollständig
+neu, lade den Spielstand und leere das Motorrad vor dem Verkleinern.
+
+Für deutsche Warnungen kannst du bei beendetem
+Spiel in SaddleGear.ini Language=Auto durch Language=de ersetzen. Die ASI
+enthält Deutsch und Englisch als Rückfallsprachen, das ZIP alle 18 Dateien.
+
+Zum Entfernen zuerst alle Taschen entnehmen, Transfers abwarten, manuell
+speichern und das Spiel beenden. Entferne SaddleGear.asi, SaddleGear.ini
+und nur den Unterordner Localization\SaddleGear. Behalte eine Sicherung
+von SaddleGear.bags, bis du den Inhalt geprüft hast.
+
+
+FRANÇAIS
+
+1. Crée une sauvegarde manuelle distincte. Vide les sacs gérés par tout
+   autre mod de rangement pour motos. Ferme le jeu, puis désactive ce mod,
+   y compris BikeStash. SaddleGear ne peut pas importer ses sacs.
+2. Décompresse le ZIP. Copie SaddleGear.asi, SaddleGear.ini et le dossier
+   Localization dans le dossier mods de VODKA, à côté de ViceHook.dll.
+   Fusionne les dossiers pour conserver les autres traductions. Vérifie la
+   présence de mods\Localization\SaddleGear\fr.ini. Conserve les licences.
+3. Active les mods natifs et ViceHook dans VODKA. Relance le jeu et charge
+   le mode Histoire hors ligne, en exploration libre. Cherche la mention
+   "[SaddleGear] 1.0 active." dans mods\ViceHook.log. AutoStash est
+   facultatif. Aucun menu VISE n’est nécessaire.
+
+Gare la moto dehors, descends et place-toi juste derrière elle. Suis les
+indications à l’écran. Avec les commandes Xbox par défaut, appuie sur X
+pour ranger un sac ou ouvrir la liste. Appuie sur A pour prendre le sac
+sélectionné ou sur B pour revenir. Sur ta moto enregistrée, maintiens LB,
+appuie sur RB pour accéder aux objets et sélectionne
+le cintre en bas à droite. Utilise LT ou RT pour parcourir les tenues
+enregistrées pour les véhicules. Attends quelques secondes après avoir
+rangé les sacs. En cas d’alerte, vérifie tous les emplacements et
+ViceHook.log avant de sauvegarder. Évite de recharger les plugins pendant
+un transfert.
+
+Sur la carte du menu pause, sélectionne ta moto enregistrée pour voir la
+valeur maximale du butin de tous les sacs. Le total correspond aux meilleures
+offres en argent. Un acheteur peut proposer moins.
+
+Garde mods\SaddleGear.bags avec tes sauvegardes. Seules tes motos
+enregistrées bénéficient de cette restauration. Vide les autres avant de
+t’éloigner ou de recharger une partie.
+
+RÉGLAGES
+Ferme le jeu, modifie les lignes de la section [SaddleGear] dans
+mods\SaddleGear.ini et relance complètement le jeu. L’ASI crée le fichier
+manquant au premier démarrage compatible. ViceHook.log indique le nombre
+de places. Utilise 1 pour activer et 0 pour désactiver. Les nombres
+incorrects reprennent leur valeur par défaut.
+
+StashSize=2          2, 4, 6, 8 ou 10 emplacements par moto.
+AutoPack=1           Regrouper les objets compatibles sur la même moto.
+PackDelayMs=1500     Attendre 500 à 10000 ms avant de regrouper ou nettoyer.
+RemoveEmptyBags=1    Retirer les sacs vides après vérification, même sans tri.
+ShowBags=1           Afficher deux sacs au maximum, même avec dix places.
+ItemsWheel=1         Activer la page des objets sur une moto enregistrée.
+ShowBagIcons=1       Afficher le sac sur le repère et dans Scooter Bros.
+ShowStashValue=1     Afficher la valeur maximale sur la carte du menu pause.
+KeepParked=1         Garder temporairement jusqu’à quatre motos chargées
+                     non enregistrées.
+
+StashSize=6 donne six places. La capacité de chaque sac reste la même.
+Avant de réduire le nombre de places, fais une copie des sauvegardes et
+de SaddleGear.bags et vide tes motos enregistrées dans chaque partie.
+Si un sac occupe une place hors limite, le mod conserve les données et
+bloque le rangement de cette moto. Rétablis StashSize=10, relance le jeu,
+charge cette partie et vide la moto avant de réduire le nombre de places.
+
+Pour les alertes en français, ferme
+le jeu et remplace Language=Auto par Language=fr dans SaddleGear.ini.
+L’ASI contient l’anglais et l’allemand. Le ZIP inclut les 18 fichiers.
+
+Pour désinstaller le mod, récupère les sacs, attends la fin des transferts,
+sauvegarde manuellement et ferme le jeu. Retire SaddleGear.asi, SaddleGear.ini
+et uniquement le sous-dossier Localization\SaddleGear. Conserve une copie
+de SaddleGear.bags le temps de vérifier le contenu.
+
+
+Credits  /  Quellen  /  Crédits
+Adapted from BikeStash 0.14.0 by matstar862. Uses MinHook and the ViceHook
+interface. See NOTICES.txt, BIKESTASH-LICENSES.txt and MINHOOK-LICENSE.txt.

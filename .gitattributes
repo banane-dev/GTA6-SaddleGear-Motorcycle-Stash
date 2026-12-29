@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+src/SaddleGear.ini text eol=crlf
+# Keep upstream notices byte-for-byte in the checkout and the ASI resource.
+NOTICES.txt -text whitespace=cr-at-eol,-blank-at-eof
+BIKESTASH-LICENSES.txt -text whitespace=cr-at-eol
+vendor/minhook/** -text
+*.jpg binary
+*.png binary
